@@ -1,0 +1,201 @@
+/* Reset e base */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg-page: #F7F4F0;
+  --label-color: #EB634D;
+  --text-dark: #2d2d2d;
+  --text-muted: #555;
+  --tag-blue: #2563eb;
+  --tag-purple: #7c3aed;
+  --tag-red: #b91c1c;
+  --tag-orange: #ea580c;
+  --divider: #e5e2de;
+  --max-width: 720px;
+  --radius: 12px;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-page);
+  color: var(--text-dark);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Container principal */
+.page {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 3rem;
+}
+
+/* Seções */
+.section {
+  margin-bottom: 3rem;
+}
+
+.section:last-of-type {
+  margin-bottom: 2rem;
+}
+
+/* Labels (SUA PRÓXIMA VIAGEM, PARA OS AMANTES DE HISTÓRIA) */
+.label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--label-color);
+  margin-bottom: 0.5rem;
+}
+
+/* Títulos principais */
+.title {
+  font-size: clamp(1.75rem, 4vw, 2.25rem);
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 1.5rem;
+  line-height: 1.25;
+}
+
+/* Imagens */
+.figure {
+  margin: 0 0 1.5rem;
+}
+
+.section-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: var(--radius);
+  object-fit: cover;
+}
+
+/* Texto de parágrafo */
+.text {
+  font-size: 1rem;
+  color: var(--text-dark);
+  margin-bottom: 1.25rem;
+  text-align: left;
+}
+
+/* Hero: espaçamento entre label e próximo título */
+.hero .label + .title {
+  margin-top: 0.25rem;
+}
+
+.hero .title + .figure {
+  margin-top: 0.5rem;
+}
+
+.hero .label:last-of-type {
+  margin-top: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.hero .title:last-of-type {
+  margin-bottom: 0;
+}
+
+/* Destinos */
+.destination-title {
+  font-size: clamp(1.35rem, 3vw, 1.6rem);
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 0.75rem;
+}
+
+/* Bom para */
+.good-for {
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.good-for strong {
+  display: block;
+  font-size: 0.95rem;
+  color: var(--text-dark);
+  margin-bottom: 0.35rem;
+}
+
+.good-for ul {
+  list-style: none;
+}
+
+.good-for li {
+  position: relative;
+  padding-left: 1.25rem;
+  margin-bottom: 0.25rem;
+  font-size: 0.95rem;
+}
+
+.good-for li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.5em;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.tag {
+  font-weight: 500;
+}
+
+.tag--blue {
+  color: var(--tag-blue);
+}
+
+.tag--purple {
+  color: var(--tag-purple);
+}
+
+.tag--red {
+  color: var(--tag-red);
+}
+
+.tag--orange {
+  color: var(--tag-orange);
+}
+
+/* Divisor */
+.divider {
+  border: none;
+  border-top: 1px solid var(--divider);
+  margin: 1.5rem 0 1.25rem;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  padding-top: 2rem;
+  margin-top: 1rem;
+}
+
+/* Responsivo */
+@media (min-width: 640px) {
+  .page {
+    padding: 3rem 2rem 4rem;
+  }
+
+  .section {
+    margin-bottom: 3.5rem;
+  }
+}
